@@ -8,29 +8,29 @@
       "id": 701,
       "main": "Mist",
       "description": "mist",
-      "icon": "50d"
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.02,
-    "feels_like": 9.02,
-    "temp_min": 8.44,
-    "temp_max": 10.41,
-    "pressure": 1035,
-    "humidity": 90,
-    "sea_level": 1035,
-    "grnd_level": 1031
+    "temp": 8.19,
+    "feels_like": 7.03,
+    "temp_min": 7.64,
+    "temp_max": 9.3,
+    "pressure": 1038,
+    "humidity": 92,
+    "sea_level": 1038,
+    "grnd_level": 1033
   },
-  "visibility": 8000,
+  "visibility": 6000,
   "wind": {
-    "speed": 1.03,
-    "deg": 0
+    "speed": 2.06,
+    "deg": 100
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796475547,
+  "dt": 1796507061,
   "sys": {
     "type": 2,
     "id": 2011528,
@@ -42,5 +42,5 @@
   "id": 2651500,
   "name": "Dartford",
   "cod": 200,
-  "_last_updated_utc": "2026-12-05T12:59:07.580Z"
+  "_last_updated_utc": "2026-12-05T21:44:21.423Z"
 }
