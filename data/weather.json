@@ -5,32 +5,35 @@
   },
   "weather": [
     {
-      "id": 803,
-      "main": "Clouds",
-      "description": "broken clouds",
-      "icon": "04n"
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.81,
-    "feels_like": 6.79,
-    "temp_min": 8.75,
-    "temp_max": 10.72,
-    "pressure": 994,
-    "humidity": 86,
-    "sea_level": 994,
-    "grnd_level": 990
+    "temp": 10.39,
+    "feels_like": 9.78,
+    "temp_min": 9.46,
+    "temp_max": 10.97,
+    "pressure": 993,
+    "humidity": 88,
+    "sea_level": 993,
+    "grnd_level": 988
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.69,
-    "deg": 170
+    "speed": 3.6,
+    "deg": 190
+  },
+  "rain": {
+    "1h": 0.11
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1797567222,
+  "dt": 1797595530,
   "sys": {
     "type": 2,
     "id": 2011528,
@@ -42,5 +45,5 @@
   "id": 2651500,
   "name": "Dartford",
   "cod": 200,
-  "_last_updated_utc": "2026-12-18T04:13:42.677Z"
+  "_last_updated_utc": "2026-12-18T12:05:30.035Z"
 }
