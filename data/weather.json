@@ -8,29 +8,29 @@
       "id": 802,
       "main": "Clouds",
       "description": "scattered clouds",
-      "icon": "03n"
+      "icon": "03d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 10.9,
-    "feels_like": 10.27,
-    "temp_min": 10.02,
-    "temp_max": 11.38,
-    "pressure": 1018,
-    "humidity": 85,
-    "sea_level": 1018,
-    "grnd_level": 1013
+    "temp": 10.41,
+    "feels_like": 9.31,
+    "temp_min": 9.65,
+    "temp_max": 10.97,
+    "pressure": 1022,
+    "humidity": 69,
+    "sea_level": 1022,
+    "grnd_level": 1017
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.69,
-    "deg": 260
+    "speed": 5.66,
+    "deg": 280
   },
   "clouds": {
     "all": 40
   },
-  "dt": 1798434142,
+  "dt": 1798472640,
   "sys": {
     "type": 2,
     "id": 2011528,
@@ -42,5 +42,5 @@
   "id": 2651500,
   "name": "Dartford",
   "cod": 200,
-  "_last_updated_utc": "2026-12-28T05:02:22.391Z"
+  "_last_updated_utc": "2026-12-28T15:44:00.379Z"
 }
