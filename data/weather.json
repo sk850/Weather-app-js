@@ -5,42 +5,42 @@
   },
   "weather": [
     {
-      "id": 802,
-      "main": "Clouds",
-      "description": "scattered clouds",
-      "icon": "03n"
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.36,
-    "feels_like": 3.21,
-    "temp_min": 5.72,
-    "temp_max": 6.97,
-    "pressure": 995,
+    "temp": 4.59,
+    "feels_like": 0.52,
+    "temp_min": 3.49,
+    "temp_max": 4.99,
+    "pressure": 993,
     "humidity": 84,
-    "sea_level": 995,
-    "grnd_level": 990
+    "sea_level": 993,
+    "grnd_level": 989
   },
   "visibility": 10000,
   "wind": {
-    "speed": 4.63,
-    "deg": 230
+    "speed": 5.66,
+    "deg": 240
   },
   "clouds": {
-    "all": 40
+    "all": 1
   },
-  "dt": 1798662859,
+  "dt": 1798683163,
   "sys": {
     "type": 2,
     "id": 2011528,
     "country": "GB",
-    "sunrise": 1798617871,
-    "sunset": 1798646296
+    "sunrise": 1798704271,
+    "sunset": 1798732753
   },
   "timezone": 0,
   "id": 2651500,
   "name": "Dartford",
   "cod": 200,
-  "_last_updated_utc": "2026-12-30T20:34:19.264Z"
+  "_last_updated_utc": "2026-12-31T02:12:43.241Z"
 }
